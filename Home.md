@@ -1,1 +1,1 @@
-Welcome to the anaya wiki!
+Welcome to the Anaya wiki!
